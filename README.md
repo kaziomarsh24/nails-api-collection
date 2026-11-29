@@ -4,6 +4,17 @@ Official API collection and testing environment for the **Nails by Codie** backe
 
 ---
 
+## 🔗 Connected Repositories (Platform Ecosystem)
+
+| Component | Role | Organization Repository |
+| :--- | :--- | :--- |
+| **API Request Collection (This Repo)**| Bruno Collection & Environments | [CodeXdevs26/nails-api-collection](https://github.com/CodeXdevs26/nails-api-collection) |
+| **Backend API** | Laravel 12 Core API & Business Logic | [CodeXdevs26/nail-tech](https://github.com/CodeXdevs26/nail-tech) |
+| **Admin Dashboard** | React 18 / Vite TypeScript Frontend | [CodeXdevs26/nails-by-codie-dashboard](https://github.com/CodeXdevs26/nails-by-codie-dashboard) |
+| **Production Deployment Stack**| Standalone VPS Docker Compose & Nginx | [CodeXdevs26/nails-deployment-](https://github.com/CodeXdevs26/nails-deployment-) |
+
+---
+
 ## 🚀 Overview
 
 This collection is configured for **[Bruno](https://www.usebruno.com/)**, an open-source, fast, git-friendly API client (lightweight Postman alternative). All collection files and environments are stored as plain text files in version control.
